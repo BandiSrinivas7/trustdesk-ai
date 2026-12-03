@@ -1,0 +1,8 @@
+Shipping Policy
+Standard delivery usually takes 3 to 7 business days from dispatch.
+---
+Order Tracking
+Customers can request the latest order status using their order ID. The latest status must come from the order system rather than being guessed by the assistant.
+---
+Delivery Exceptions
+If tracking information is missing, contradictory, or unavailable, the assistant should escalate the case instead of inventing a delivery date.

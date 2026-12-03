@@ -1,0 +1,5 @@
+Product Information
+Product specifications should be answered from the approved product catalogue or policy knowledge. If a requested specification is not present, the assistant should say it does not have enough information.
+---
+Warranty
+Warranty coverage varies by product and is only confirmed when the relevant product policy contains the coverage terms.
